@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/ticketComplet.css" />
+    <title>Conference ticket generator</title>
+  </head>
+  <body>
+    <main class="main-content">
+      <div class="ticket-upload" id="ticketG">
+        <div class="content-title">
+          <div class="content-logo"></div>
+        </div>
+        <div class="content-text">
+          <h1 class="text-presentation">
+            Yor Journey to Coding Conf <br />
+            2025 Starts Here!
+          </h1>
+          <span class="span-presentation"
+            >Secure your spot at next year's biggest coding conference</span
+          >
+        </div>
+        <div class="upload-img">
+          <p class="text-paragraph">Upload Avatar</p>
+          <div class="content-img">
+            <input type="file" class="img" id="fileInput" accept=".png,.jpg,.jpeg,.webp" />
+            <label id="slectImg" for="fileInput" class="custom-upload">
+              <div class="icon"></div>
+              <span class="text-span">Drag and drop or click to upload </span>
+            </label>
+            <div id="contentChange" class="content-change-img">
+              <div class="content-new-img" id="imgUser"></div>
+              <div class="content-buttons">
+                <button type="button" class="change-img" id="buttonRemove">Remove image</button>
+                <button type="button" class="change-img" id="buttonChange">Change image</button>
+              </div>
+            </div>
+          </div>
+          <span>Upload your photo (JPG or PNG, max size:500KB)</span>
+          <span id="errorText" class="error-text"
+            >File too large. Please upload a photo under 500KB</span
+          >
+        </div>
+        <form class="content-form" action="#">
+          <div class="user-content">
+            <label for="name">Full Name</label>
+            <input id="nameUser" type="text" class="text-inputs" />
+            <span id="errorName" class="error-text">Please enter a valid name</span>
+          </div>
+          <div class="user-content">
+            <label for="email">Email Addres</label>
+            <input
+              id="userEmail"
+              type="email"
+              class="text-inputs"
+              placeholder="example@email.com"
+            />
+            <span id="errorEmail" class="error-text">Please enter a valid email address</span>
+          </div>
+          <div class="user-content">
+            <label>GitHub Username</label>
+            <input id="userGit" type="text" class="text-inputs" placeholder="@yourusername" />
+            <span id="errorGit" class="error-text">Please enter a valid username GitHub</span>
+          </div>
+          <button id="buttonGenerate" type="submit" class="generete-button">
+            Generate My Ticket
+          </button>
+        </form>
+      </div>
+      <div class="completed-ticked" id="ticketC">
+        <div class="content">
+          <div class="content-logo"></div>
+          <h1 class="text-congrats">
+            Congrats,<span id="spanName" class="span-name">Eduardo Merlin</span> <br />
+            Your ticked is ready.
+          </h1>
+          <p class="paragrph-congrats">
+            We've emailed your ticket to <br />
+            <span class="span-email" id="spanEmail">merlin@gmail.com</span> and will send updates in
+            <br />
+            the run up to the event
+          </p>
+        </div>
+        <div class="ticket-completed">
+          <div class="info-date">
+            <div class="logo-ticket"></div>
+            <p class="date">
+              <span id="spanDate" class="span-date">jan 31,2026</span> /
+              <span class="span-from">Mexico City</span>
+            </p>
+          </div>
+          <div class="user-info">
+            <div id="userImage" class="image-user"></div>
+            <div class="content-info">
+              <h2 id="nameTicket" class="name-user">Eduardo Merlin</h2>
+              <span id="gitTicket" class="git-user">@merlin6554</span>
+            </div>
+          </div>
+          <span id="numberTicket" class="code-span"># 065656</span>
+        </div>
+      </div>
+    </main>
+    <script src="./assets/js/index.js"></script>
+  </body>
+</html>

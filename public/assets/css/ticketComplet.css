@@ -1,0 +1,113 @@
+.completed-ticked {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 4rem;
+  row-gap: 12rem;
+}
+
+.content {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 2rem;
+}
+
+.text-congrats {
+  font-size: 3.5rem;
+  text-align: center;
+}
+
+.span-name {
+  background: linear-gradient(to right, hsl(7deg 86% 67%), hsl(0deg 0% 100%));
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.span-email {
+  font-weight: bold;
+  color: hsl(7deg 88% 67%);
+}
+
+.paragrph-congrats {
+  font-size: 1.5rem;
+  opacity: 0.5;
+  text-align: center;
+}
+
+.ticket-completed {
+  width: 38%;
+  min-height: 22rem;
+  background-image: url('../img/pattern-ticket.svg');
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  position: relative;
+}
+
+.info-date {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  padding-left: 2rem;
+}
+
+.logo-ticket {
+  width: 100%;
+  height: 4rem;
+  background-image: url('../img/logo-full.svg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.date {
+  text-align: center;
+  color: white;
+  font-size: 1rem;
+  padding-left: 2rem;
+}
+
+.user-info {
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  column-gap: 0.5rem;
+  padding-left: 1rem;
+}
+
+.image-user {
+  width: 6rem;
+  height: 6rem;
+  background-image: url('../img/image-avatar.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 0.5rem;
+}
+
+.content-info {
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.5rem;
+  justify-content: center;
+}
+
+.code-span {
+  font-size: 2.5rem;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  position: absolute;
+  left: 41rem;
+  opacity: 0.5;
+}
+
+.hidden {
+  display: none;
+}
